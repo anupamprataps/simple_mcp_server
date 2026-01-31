@@ -1,0 +1,17 @@
+{
+  "name": "simple-mcp-server",
+  "version": "1.0.0",
+  "description": "A simple MCP server for testing",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "server", "test"],
+  "author": "",
+  "license": "MIT"
+}
